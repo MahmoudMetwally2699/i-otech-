@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brown-500: #5B2F21;
+  --brown-700: #3F1F17;
+}
+
+html, body, #__next {
+  height: 100%;
+}
+
+body {
+  @apply bg-brown-500 text-white font-sans;
+}
+
+.container { max-width: 1200px; margin-left: auto; margin-right: auto; }

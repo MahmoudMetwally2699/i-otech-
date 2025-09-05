@@ -1,0 +1,73 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "ourTeam": "Our Team",
+    "about": "About Us",
+    "contact": "Contact Us",
+    "blog": "Blog",
+    "search": "Search...",
+    "bookAppointment": "Book Appointment",
+    "noServices": "No services"
+  },
+  "hero": {
+    "readMore": "Read More",
+    "getStarted": "Get Started",
+    "welcomeTitle": "Welcome to Our Platform",
+    "welcomeSubtitle": "We provide cutting-edge technical services",
+    "techExpertsTitle": "Technology Experts",
+    "techExpertsSubtitle": "Specialized team in latest technologies"
+  },
+  "home": {
+    "ourTeam": "Our Team"
+  },
+  "team": {
+    "title": "Our Team",
+    "subtitle": "Meet our expert team who work to bring your vision to life.",
+    "noMembers": "No team members yet.",
+    "roles": {
+      "leadDeveloper": "Lead Developer",
+      "uxuiDesigner": "UX/UI Designer",
+      "projectManager": "Project Manager"
+    }
+  },
+  "clients": {
+    "title": "Our Clients",
+    "subtitle": "Companies that trust us with their projects.",
+    "noClients": "No clients yet."
+  },
+  "testimonials": {
+    "title": "What our clients are saying",
+    "subtitle": "Our clients range from individual investors, to local, international as well as Fortune 500 companies.",
+    "quote1": "With the help of the hospitable staff of Al Safar and Partners I was able to get my work done without any hassle. The help I received helped me a great deal to overcome the issues that I faced. I was always updated about my case and my queries never went unanswered.",
+    "quote2": "Outstanding professionalism and attention to detail. The team delivered exactly what we needed, on time and within budget. I would highly recommend their services to anyone looking for quality work."
+  },
+  "footer": {
+    "subscribe": "Subscribe to Newsletter",
+    "quickLinks": "Quick Links",
+    "companyDescription": "We are a technology company specialized in developing innovative solutions.",
+    "subscribed": "Subscribed successfully",
+    "alreadySubscribed": "Email already subscribed",
+    "subscriptionError": "Subscription error",
+    "email": "Email",
+    "allRightsReserved": "All rights reserved."
+  },
+  "search": {
+    "title": "Search Results for: \"{query}\"",
+    "searching": "Searching...",
+    "services": "Services",
+    "teamMembers": "Team Members",
+    "noServicesFound": "No matching services found",
+    "noTeamFound": "No matching team members found",
+    "viewDetails": "View Details"
+  },
+  "service": {
+    "title": "Service {id}",
+    "overview": "Overview",
+    "detailsFromCMS": "Service details will be available soon from the CMS.",
+    "contentFromCMS": "This page content will be loaded from Strapi CMS based on the service ID."
+  },
+  "common": {
+    "loading": "Loading..."
+  }
+}
